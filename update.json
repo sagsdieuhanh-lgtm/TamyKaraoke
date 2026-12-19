@@ -2,11 +2,11 @@
   "schema": 1,
   "available": true,
   "packageName": "vn.tamy.ktv",
-  "versionName": "1.0.2",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/sagsdieuhanh-lgtm/TamyKaraoke/releases/download/v1.0.2/TAMY-KARAOKE-V1.0.2.apk",
-  "sha256": "7e75301e03e8e021ecb6097f485b21dae0333086c1ff34932e8361e782346e1e",
+  "versionName": "1.0.3",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/sagsdieuhanh-lgtm/TamyKaraoke/releases/download/v1.0.3/TAMY-KARAOKE-V1.0.3.apk",
+  "sha256": "affc1804236c6c9d04ab59b629621fb0da80ee61ba195c9063a6e35664ca4a1f",
   "size": 19436985,
   "signerSha256": "ef5c657b0172fa3bfddd65eec536a9a885b58ae102b1724bf402b79311ffad12",
-  "notes": "TAMY KTV V1.0.2 - cập nhật chính thức"
+  "notes": "TAMY KTV V1.0.3 - cập nhật chính thức"
 }
